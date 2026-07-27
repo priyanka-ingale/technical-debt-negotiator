@@ -212,7 +212,7 @@ The Python backend runs the same analysis non-interactively against real reposit
 pip install -r requirements.txt
 
 # 2. Set your Anthropic API key
-export ANTHROPIC_API_KEY=sk-ant-...
+export ANTHROPIC_API_KEY=***
 
 # 3. Run against your repos and JIRA backlog
 python agent/agent.py \
